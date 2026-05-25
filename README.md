@@ -56,6 +56,8 @@ Built as a trial project for [Chardi.ai](https://chardi.ai) — a Bloomberg Term
 ---
 
 ### 🏏 [Predict-11](https://github.com/Janu-Chaudhary/Predict-11) — IPL Fantasy Team Predictor
+> **Live → [predict-11.netlify.app](https://predict-your-11.netlify.app)**
+
 
 Built a predictive analytics engine using **Flask + Pandas** that generates optimal Dream11 squads by scoring players across three signals — head-to-head matchups, venue history, and recent form — over 15+ years of IPL data (2008–2025).
 
@@ -80,6 +82,8 @@ A background Java daemon using **Java NIO WatchService** to monitor file system 
 ---
 
 ### 📊 [TagTrendz](https://github.com/Janu-Chaudhary/Tagtrendz) — StackOverflow Trend Analyzer
+> **Live → [tagtrendz.netlify.app](https://tagtrendz.netlify.app)**
+
 
 Scraped and indexed 27,000+ StackOverflow pages using **BeautifulSoup + Selenium**, built ETL pipelines for 45,000+ unique tags, and visualized 3 years of technology trend data.
 
