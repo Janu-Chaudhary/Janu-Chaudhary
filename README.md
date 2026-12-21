@@ -1,6 +1,6 @@
 # Janu Chaudhary
 
-Founding-team engineering intern at chardi.ai, an opportunity-intelligence startup, working across the data-acquisition pipeline, the API gateway, database layer, and job-scheduling infrastructure, with parts of the frontend. Since June 2026: 1,400+ commits (993 root-caused bug fixes, not new features) and 189 merged pull requests.
+Founding-team engineering intern at chardi.ai, an opportunity-intelligence startup, working across the data-acquisition pipeline, the API gateway, database layer, and job-scheduling infrastructure, with parts of the frontend. Since June 2026: 1,400+ commits (993 root-caused bug fixes, not new features) and 189 merged pull requests, filed through my company GitHub account (janu-droid), same work.
 
 Alongside the internship, building [1ERP](https://1erp.solutions/), a multi-tenant, offline-first ERP for small manufacturing units, with two friends.
 
@@ -24,7 +24,7 @@ Turns a recorded consultation into a SOAP note a doctor will actually sign, not 
 
 **[OpenTune](https://github.com/Janu-Chaudhary/OPEN-TUNE)** — real-time pitch-correction engine
 
-Built because the free mobile autotune tools ship 2010-era DSP: presets instead of control, flattened formants, a result that sounds like cheap autotune. A portable C++17 engine designed for under 20ms round-trip latency with formants preserved, written from scratch instead of wrapped around an existing library.
+Built because the free mobile autotune tools ship 2010-era DSP: presets instead of control, flattened formants, a result that sounds like cheap autotune. A portable C++17 engine designed for under 20ms round-trip latency with formants preserved, written from scratch instead of wrapped around an existing library. Early-stage: offline pitch detection and correction are working; real-time processing and the Indian-music-specific model aren't built yet.
 
 **[PolypHunter](https://github.com/Janu-Chaudhary/PolypHunter)** — polyp segmentation in colonoscopy video
 
@@ -32,9 +32,9 @@ Four segmentation architectures (U-Net, ResNet/MobileNet U-Net, Attention U-Net,
 
 **[Predict-11](https://github.com/Janu-Chaudhary/Predict-11)** — IPL fantasy squad optimiser
 
-Most fantasy-squad tools rank players; this one optimises the XI. A LightGBM model scores players on head-to-head matchups, venue history, and recent form across 15+ years of IPL data (2008-2025), outputs a quantile range per player instead of a point estimate, and an exact-XI optimiser turns that into an actual squad. Next.js, FastAPI, Postgres, with a Model Lab for comparing runs.
+Most fantasy-squad tools rank players; this one optimises the XI. A LightGBM model scores players on head-to-head matchups, venue history, and recent form across 19 seasons of IPL data (2008-2026), outputs a quantile range per player instead of a point estimate, and an exact-XI optimiser turns that into an actual squad. Next.js, FastAPI, Postgres, with a Model Lab for comparing runs.
 
-A few other things live in the repos tab: a government-contracts dashboard pulling 130,000+ records across 15 portals (chardi-contracts), a two-stage NLP crisis-detection chatbot (MindSahayak), a file-watching daemon in Java (Gatekeeper), a from-scratch Myers diff implementation, and a StackOverflow trend scraper.
+A few other things live in the repos tab: a government-contracts dashboard pulling 130,000+ records across 15 portals (chardi-contracts), a two-stage NLP crisis-detection chatbot built solo within a group project (MindSahayak), a file-watching daemon in Java (Gatekeeper), a from-scratch Myers diff implementation, and a StackOverflow trend scraper.
 
 ## How I work
 
