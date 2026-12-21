@@ -1,6 +1,6 @@
 # Janu Chaudhary
 
-Founding-team engineering intern at chardi.ai, an opportunity-intelligence startup, working across the data-acquisition pipeline, the API gateway, database layer, and job-scheduling infrastructure, with parts of the frontend. Since June 2026: 1,400+ commits (993 root-caused bug fixes, not new features) and 189 merged pull requests, filed through my company GitHub account (janu-droid), same work.
+Founding-team engineering intern at chardi.ai, an opportunity-intelligence startup, working across the data-acquisition pipeline, the API gateway, database layer, and job-scheduling infrastructure, with parts of the frontend. Since June 2026: 1,400+ commits (993 root-caused bug fixes, not new features) and 189 merged pull requests, filed through my company GitHub account ([janu-droid](https://github.com/janu-droid)), same work.
 
 Alongside the internship, building [1ERP](https://1erp.solutions/), a multi-tenant, offline-first ERP for small manufacturing units, with two friends.
 
