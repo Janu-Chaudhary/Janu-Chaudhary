@@ -34,7 +34,7 @@ Four segmentation architectures (U-Net, ResNet/MobileNet U-Net, Attention U-Net,
 
 Most fantasy-squad tools rank players; this one optimises the XI. A LightGBM model scores players on head-to-head matchups, venue history, and recent form across 15+ years of IPL data (2008-2025), outputs a quantile range per player instead of a point estimate, and an exact-XI optimiser turns that into an actual squad. Next.js, FastAPI, Postgres, with a Model Lab for comparing runs.
 
-A few other things live in the repos tab: a government-contracts dashboard pulling 135,000+ records across 15 portals (chardi-contracts), a two-stage NLP crisis-detection chatbot (MindSahayak), a file-watching daemon in Java (Gatekeeper), a from-scratch Myers diff implementation, and a StackOverflow trend scraper.
+A few other things live in the repos tab: a government-contracts dashboard pulling 130,000+ records across 15 portals (chardi-contracts), a two-stage NLP crisis-detection chatbot (MindSahayak), a file-watching daemon in Java (Gatekeeper), a from-scratch Myers diff implementation, and a StackOverflow trend scraper.
 
 ## How I work
 
