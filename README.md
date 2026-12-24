@@ -2,7 +2,7 @@
 
 Founding-team engineering intern at chardi.ai, an opportunity-intelligence startup, working across the data-acquisition pipeline, the API gateway, database layer, and job-scheduling infrastructure, with parts of the frontend. Since June 2026: 1,400+ commits (993 root-caused bug fixes, not new features) and 189 merged pull requests, filed through my company GitHub account ([janu-droid](https://github.com/janu-droid)), same work.
 
-Alongside the internship, contributing to [1ERP](https://1erp.solutions/) (pilot stage, invite-only), an offline-first ERP for small manufacturing units built with two friends. My own part there has been infrastructure and security rather than the core product: found and fixed a live rate-limit bypass (the login limiter trusted a client-spoofable X-Forwarded-For header, caught via 14 failed admin logins in a row with no 429), stood up the free-tier public demo on Render and Neon including handling Neon's idle-connection drops so the server doesn't crash mid-request, and did the engineering for the rebrand from industry-specific branding to the neutral identity it shows pre-login now.
+Alongside the internship, building [1ERP](https://1erp.solutions/), a multi-tenant, offline-first ERP for small manufacturing units, with two friends.
 
 **Highlights**
 
